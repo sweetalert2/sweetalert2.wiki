@@ -1,1 +1,59 @@
-Welcome to the sweetalert2 wiki!
+#### 1. IE support
+
+By default SweetAlert2 doesn't support IE. To enable IE 10+ support, include Promise polyfill:
+
+```html
+<script src="bower_components/es6-promise/promise.min.js"></script>
+```
+
+#### 2. Promise instead of callback function
+
+**SweetAlert:**
+```js
+swal(
+  {title: 'Are you sure?', showCancelButton: true}, 
+  function(isConfirm) {
+    ...
+  }
+);
+```
+
+**SweetAlert2:**
+```js
+swal({title: 'Are you sure?', showCancelButton: true}).then(
+  function(isConfirm) {
+    ...
+  }
+);
+```
+
+#### 3. `closeOnConfirm` and `closeOnCancel` parameters replaced with `preConfirm`
+
+**SweetAlert:**
+```js
+swal({
+  {... closeOnConfirm: false},
+  function() {
+    // perform AJAX request
+  }
+});
+```
+
+**SweetAlert2:**
+```js
+swal({
+  ...
+  showLoaderOnConfirm: true,
+  preConfirm: function() {
+    return new Promise(function(resolve) {
+      setTimeout(function() {
+        resolve();
+      }, 2000);
+    });
+  }
+}).then(function(isConfirm) {
+  if (isConfirm) {
+    swal('Ajax request finished!');
+  }
+});
+```
