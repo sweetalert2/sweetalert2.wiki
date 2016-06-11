@@ -27,7 +27,31 @@ swal({title: 'Are you sure?', showCancelButton: true}).then(
 );
 ```
 
-#### 3. `closeOnConfirm` and `closeOnCancel` parameters replaced with `preConfirm`
+#### 3. Modal with input field
+
+**SweetAlert:**
+```js
+swal({
+  ...
+  type: 'input'
+  ...
+}, function(inputValue) { 
+  ...
+})
+```
+
+**SweetAlert2:**
+```js
+swal({
+  ...
+  input: 'text' // can be also 'email', 'password', 'select', 'radio', 'checkbox', 'textarea', 'file'
+  ...
+}).then(function(inputValue) { 
+  ...
+})
+```
+
+#### 4. `closeOnConfirm` and `closeOnCancel` parameters replaced with `preConfirm`
 
 **SweetAlert:**
 ```js
