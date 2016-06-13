@@ -13,7 +13,11 @@ By default SweetAlert2 doesn't support IE. To enable IE 10+ support, include Pro
 swal(
   {title: 'Are you sure?', showCancelButton: true}, 
   function(isConfirm) {
-    ...
+    if (isConfirm) {
+      // handle confirm
+    } else {
+      // handle all other cases
+    }
   }
 );
 ```
