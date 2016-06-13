@@ -21,8 +21,11 @@ swal(
 **SweetAlert2:**
 ```js
 swal({title: 'Are you sure?', showCancelButton: true}).then(
-  function(isConfirm) {
-    ...
+  function(result) {
+    // handle Confirm button click
+    // result is an optional parameter, needed for modals with input
+  }, function(dismiss) {
+    // dismiss can be 'cancel', 'overlay', 'esc' or 'timer'
   }
 );
 ```
@@ -75,9 +78,7 @@ swal({
       }, 2000);
     });
   }
-}).then(function(isConfirm) {
-  if (isConfirm) {
-    swal('Ajax request finished!');
-  }
+}).then(function() {
+  swal('Ajax request finished!');
 });
 ```
