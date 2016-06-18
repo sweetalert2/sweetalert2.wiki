@@ -58,7 +58,26 @@ swal({
 })
 ```
 
-#### 4. `closeOnConfirm` and `closeOnCancel` parameters replaced with `preConfirm`
+#### 4. Custom HTML in the title and description
+
+**SweetAlert:**
+```js
+swal({
+  title: '<span class="title">Title</span>'
+  text: '<span class="text">HTML description</span>',
+  html: true
+})
+```
+
+**SweetAlert2:**
+```js
+swal({
+  title: '<span class="title">Title</span>'
+  html: '<span class="text">HTML description</span>'
+})
+```
+
+#### 5. `closeOnConfirm` and `closeOnCancel` parameters replaced with `preConfirm`
 
 **SweetAlert:**
 ```js
