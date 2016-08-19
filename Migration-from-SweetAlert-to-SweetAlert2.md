@@ -63,7 +63,7 @@ swal({
 **SweetAlert:**
 ```js
 swal({
-  title: '<span class="title">Title</span>'
+  title: '<span class="title">Title</span>',
   text: '<span class="text">HTML description</span>',
   html: true
 })
@@ -72,7 +72,7 @@ swal({
 **SweetAlert2:**
 ```js
 swal({
-  title: '<span class="title">Title</span>'
+  title: '<span class="title">Title</span>',
   html: '<span class="text">HTML description</span>'
 })
 ```
