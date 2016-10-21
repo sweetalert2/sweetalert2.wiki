@@ -3,7 +3,7 @@
 By default SweetAlert2 doesn't support IE. To enable IE 10+ support, include Promise polyfill:
 
 ```html
-<script src="bower_components/es6-promise/promise.min.js"></script>
+<script src="bower_components/es6-promise/promise.auto.min.js"></script>
 ```
 
 #### 2. Promise instead of callback function
