@@ -1,6 +1,6 @@
 #### 1. IE support
 
-By default SweetAlert2 doesn't support IE. To enable IE 11+ support, include Promise polyfill:
+By default SweetAlert2 doesn't support IE. To enable IE 11 support, include Promise polyfill:
 
 ```html
 <script src="bower_components/es6-promise/promise.auto.min.js"></script>
