@@ -34,7 +34,7 @@ swal({title: 'Are you sure?', showCancelButton: true}).then(result => {
     // handle dismissals
     // result.dismiss can be 'cancel', 'overlay', 'esc' or 'timer'
   }
-);
+});
 ```
 
 #### 3. Modal with input field
