@@ -21,7 +21,7 @@ swal(
       // handle all other cases
     }
   }
-);
+)
 ```
 
 **SweetAlert2:**
@@ -34,7 +34,7 @@ swal({title: 'Are you sure?', showCancelButton: true}).then(result => {
     // handle dismissals
     // result.dismiss can be 'cancel', 'overlay', 'esc' or 'timer'
   }
-});
+})
 ```
 
 #### 3. Modal with input field
@@ -89,7 +89,7 @@ swal({
   function() {
     // perform AJAX request
   }
-});
+})
 ```
 
 **SweetAlert2:**
@@ -100,13 +100,13 @@ swal({
   preConfirm: function() {
     return new Promise(function(resolve) {
       setTimeout(function() {
-        resolve();
-      }, 2000);
-    });
+        resolve()
+      }, 2000)
+    })
   }
 }).then(function() {
-  swal('Ajax request finished!');
-});
+  swal('Ajax request finished!')
+})
 ```
 
 #### 6. Reversed buttons order
