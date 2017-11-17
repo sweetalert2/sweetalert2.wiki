@@ -26,12 +26,13 @@ swal(
 
 **SweetAlert2:**
 ```js
-swal({title: 'Are you sure?', showCancelButton: true}).then(
-  function(result) {
+swal({title: 'Are you sure?', showCancelButton: true}).then(result => {
+  if (result.value) {
     // handle Confirm button click
-    // result is an optional parameter, needed for modals with input
-  }, function(dismiss) {
-    // dismiss can be 'cancel', 'overlay', 'esc' or 'timer'
+    // result.value will contain `true` or the input value
+  } else {
+    // handle dismissals
+    // result.dismiss can be 'cancel', 'overlay', 'esc' or 'timer'
   }
 );
 ```
@@ -55,8 +56,8 @@ swal({
   ...
   input: 'text' // can be also 'email', 'password', 'select', 'radio', 'checkbox', 'textarea', 'file'
   ...
-}).then(function(inputValue) { 
-  ...
+}).then(function(result) { 
+  // result.value will containt the input value
 })
 ```
 
