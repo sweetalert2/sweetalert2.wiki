@@ -115,6 +115,9 @@ If you want to keep the buttons order like it was in the original SweetAlert plu
 
 ```js
 const SwalWithReverseButtons = Swal.mixin({
+  showCancelButton: true,
   reverseButtons: true
 })
+
+SwalWithReverseButtons.fire('Reversed buttons')
 ```
