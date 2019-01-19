@@ -26,7 +26,7 @@ swal(
 
 **SweetAlert2:**
 ```js
-swal({title: 'Are you sure?', showCancelButton: true}).then(result => {
+Swal.fire({title: 'Are you sure?', showCancelButton: true}).then(result => {
   if (result.value) {
     // handle Confirm button click
     // result.value will contain `true` or the input value
@@ -52,7 +52,7 @@ swal({
 
 **SweetAlert2:**
 ```js
-swal({
+Swal.fire({
   ...
   input: 'text' // can be also 'email', 'password', 'select', 'radio', 'checkbox', 'textarea', 'file'
   ...
@@ -74,7 +74,7 @@ swal({
 
 **SweetAlert2:**
 ```js
-swal({
+Swal.fire({
   title: '<span class="title">Title</span>',
   html: '<span class="text">HTML description</span>'
 })
@@ -94,7 +94,7 @@ swal({
 
 **SweetAlert2:**
 ```js
-swal({
+Swal.fire({
   ...
   showLoaderOnConfirm: true,
   preConfirm: function() {
@@ -114,7 +114,7 @@ swal({
 If you want to keep the buttons order like it was in the original SweetAlert plugin (Confirm button on the right side) set the `reverseButtons` parameter to `true`:
 
 ```js
-swal.setDefaults({
+const SwalWithReverseButtons = Swal.mixin({
   reverseButtons: true
 })
 ```
