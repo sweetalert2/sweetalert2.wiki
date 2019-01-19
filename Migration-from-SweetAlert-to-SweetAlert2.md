@@ -105,7 +105,7 @@ Swal.fire({
     })
   }
 }).then(function() {
-  swal('Ajax request finished!')
+  Swal.fire('Ajax request finished!')
 })
 ```
 
